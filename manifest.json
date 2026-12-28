@@ -15,12 +15,12 @@
       "type": "image/png"
     },
     {
-      "src": "./icons/galileo-512.png",
+      "src": ./galileo-512.png",
       "sizes": "512x512",
       "type": "image/png"
     },
     {
-      "src": "./icons/maskable-icon.png",
+      "src": ./maskable-icon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
